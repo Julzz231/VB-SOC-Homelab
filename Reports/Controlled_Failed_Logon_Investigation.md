@@ -114,3 +114,19 @@ Splunk's Time column and the new event's raw timestamp both displayed **November
 - [Microsoft: Windows Time service tools and settings](https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings)
 - [Microsoft: eventcreate](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/eventcreate)
 - [Splunk: Export data using Splunk Web](https://help.splunk.com/en/splunk-enterprise/search/search-manual/9.4/export-search-results/export-data-using-splunk-web)
+## Screenshot evidence
+
+### Windows logs received
+Application, Security, and System logs arriving from the Windows workstation.
+
+![Windows logs received in Splunk](../Screenshots/11_Windows_event_logs_received_in_Splunk.png)
+
+### Controlled failed logon detected
+The search identifies Event 4625 for the test account `soc_lab_test_01`. The historical timestamp difference is discussed in the timestamp-handling section.
+
+![Controlled Event 4625 detected](../Screenshots/20_Controlled_4625_detected_in_splunk.png)
+
+### Fresh-event timestamp validation
+The fresh test event shows matching timestamps in Splunk’s Time column and raw event text.
+
+![Fresh event timestamp alignment](../Screenshots/22_Fresh_event-timestamp-alignment_verified.png)
