@@ -22,7 +22,7 @@ Kali Linux ──(simulated attacks)──> Windows 11 ──(Universal Forwarde
 | --- | --- | --- | --- |
 | 1 | [Controlled Windows Failed-Logon Investigation](Reports/Controlled_Failed_Logon_Investigation.md) | Event ID 4625 analysis, status/sub-status codes, evidence hashing, NTP/timestamp troubleshooting | Complete |
 | 2 | SMB password guessing from Kali + Splunk alerting | Brute-force detection, success-after-failure correlation, scheduled alerts, MITRE ATT&CK T1110 | In progress |
-
+- [Lab setup and investigation screenshots](Screenshots/)
 ## Highlights from investigation 1
 
 - Validated end-to-end log collection with a uniquely named, controlled failed logon.
